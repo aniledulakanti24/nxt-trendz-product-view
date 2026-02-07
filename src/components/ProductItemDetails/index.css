@@ -1,0 +1,176 @@
+* {
+  font-family: 'Roboto';
+  box-sizing: border-box;
+}
+
+.productitem-loader-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.productItem-details-container {
+  padding: 24px;
+}
+
+.productItemList-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-image-container {
+  width: 100%;
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.productitem-details {
+  width: 100%;
+}
+
+.productitem-title {
+  color: #475569;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.productitem-price {
+  color: #171f46;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.rating-reviews-container {
+  display: flex;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.rate-container {
+  display: flex;
+  align-items: center;
+  background-color: #3b82f6;
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin-right: 12px;
+}
+
+.rating {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  margin-right: 4px;
+}
+
+.star {
+  width: 18px;
+  height: 18px;
+}
+
+.productitem-review {
+  color: #171f46;
+  font-size: 14px;
+}
+
+.productitem-description {
+  color: #616e7c;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 16px 0;
+}
+
+.label-value-container {
+  display: flex;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.label {
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.value {
+  color: #475569;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.seperator {
+  border-top: 1px solid #cbced2;
+  margin: 16px 0;
+}
+
+.counter-container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.count-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.minus-icon,
+.plus-icon {
+  font-size: 22px;
+}
+
+.count {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.addcart-button {
+  margin-top: 20px;
+  width: 160px;
+  height: 44px;
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.similar-products-header {
+  font-size: 28px;
+  color: #475569;
+  margin-top: 32px;
+}
+
+.similar-products-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .productItemList-container {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  .product-image-container {
+    width: 45%;
+  }
+
+  .productitem-details {
+    width: 45%;
+  }
+}
